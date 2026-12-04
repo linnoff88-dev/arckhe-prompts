@@ -23,6 +23,6 @@
 - Instrumente um prompt com validaçêo de saída (ex.: JSON Schema).
 
 ## Leituras (acervo)
-- [Raspar N8N Workflows — 4691](../data/2494987106/4691/content.txt)
-- [Secure GPT — pitfalls — 4780](../data/2494987106/4780/content.txt)
+- [Raspar N8N Workflows — 4691](https://linnoff88-dev.github.io/arckhe-prompts/)
+- [Secure GPT — pitfalls — 4780](https://linnoff88-dev.github.io/arckhe-prompts/)
 

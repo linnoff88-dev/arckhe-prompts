@@ -23,6 +23,6 @@
 - Crie um script de avaliaçêo com 10 cenários e critérios.
 
 ## Leituras (acervo)
-- [Recurso Memória no Claude — 4867](../data/2494987106/4867/content.txt)
-- [Prompts usado no Abacus — 4668](../data/2494987106/4668/content.txt)
+- [Recurso Memória no Claude — 4867](https://linnoff88-dev.github.io/arckhe-prompts/)
+- [Prompts usado no Abacus — 4668](https://linnoff88-dev.github.io/arckhe-prompts/)
 

@@ -27,7 +27,7 @@
 - Inclua: objetivo, prompts, evidências (imagens/links), aprendizados
 
 ## Leituras (acervo)
-- [Mapa da Dor — 4739](../data/2494987106/4739/content.txt)
-- [Prompts usado no Abacus — 4668](../data/2494987106/4668/content.txt)
-- [Prompt Guide 4 Iniciantes e Avançado — 4819](../data/2494987106/4819/content.txt)
+- [Mapa da Dor — 4739](https://linnoff88-dev.github.io/arckhe-prompts/)
+- [Prompts usado no Abacus — 4668](https://linnoff88-dev.github.io/arckhe-prompts/)
+- [Prompt Guide 4 Iniciantes e Avançado — 4819](https://linnoff88-dev.github.io/arckhe-prompts/)
 

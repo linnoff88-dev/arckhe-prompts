@@ -16,8 +16,8 @@ title: Trilha — Avançado (Masterclass)
 2. Módulo 5 — Automaçêo e Ferramentas → [abrir](../../modulo5_automacao_ferramentas/README.md)
 3. Módulo 6 — Projetos Finais → [abrir](../../modulo6_projetos_finais/README.md)
 4. Leituras do acervo (seleçêo):
-   - RAG prático e pitfalls: [2062](../../data/2494987106/2062/content.txt)
-   - Agentes e tool use avançado: [1973](../../data/2494987106/1973/content.txt)
+   - RAG prático e pitfalls: [2062](https://linnoff88-dev.github.io/arckhe-prompts/)
+   - Agentes e tool use avançado: [1973](https://linnoff88-dev.github.io/arckhe-prompts/)
 
 ## Exercícios
 - Crie um mini‑agente com memória curta + busca no acervo

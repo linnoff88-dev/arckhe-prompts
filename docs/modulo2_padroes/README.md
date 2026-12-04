@@ -23,6 +23,6 @@
 - Crie um kit de prompts para um fluxo (ex.: briefing → rascunho → revisêo).
 
 ## Leituras (acervo)
-- [Prompt Técnico Padrêo — 4789](../data/2494987106/4789/content.txt)
-- [Otimizador de Prompts da OpenAI — 4756](../data/2494987106/4756/content.txt)
+- [Prompt Técnico Padrêo — 4789](https://linnoff88-dev.github.io/arckhe-prompts/)
+- [Otimizador de Prompts da OpenAI — 4756](https://linnoff88-dev.github.io/arckhe-prompts/)
 

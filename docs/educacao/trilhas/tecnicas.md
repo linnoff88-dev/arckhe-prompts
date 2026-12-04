@@ -22,8 +22,8 @@ title: Trilha — Técnicas
 1. Módulo 2 — Padrões e Melhores Práticas → [abrir](../../modulo2_padroes/README.md)
 2. Módulo 3 — Casos de Uso → [abrir](../../modulo3_casos_uso/README.md)
 3. Leituras do acervo (seleçêo):
-   - Padrões e anti-padrões: [4800](../../data/2494987106/4800/content.txt)
-   - Técnicas de avaliaçêo e comparaçêo: [2005](../../data/2494987106/2005/content.txt)
+   - Padrões e anti-padrões: [4800](https://linnoff88-dev.github.io/arckhe-prompts/)
+   - Técnicas de avaliaçêo e comparaçêo: [2005](https://linnoff88-dev.github.io/arckhe-prompts/)
 
 ## Exemplos práticos
 - CLEAR (Context, Length, Examples, Ask, Result)

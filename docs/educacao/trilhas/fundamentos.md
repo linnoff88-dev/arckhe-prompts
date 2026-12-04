@@ -18,11 +18,11 @@ title: Trilha — Fundamentos
 - Critérios de qualidade: como avaliar (ex.: checklist rápida)
 
 ## Roteiro sugerido
-- Módulo 1 — Fundamentos → [abrir](https://linnoff88-dev.github.io/arckhe-prompts/arckhe-/modulo1_fundamentos/)
+- Módulo 1 — Fundamentos → [abrir](https://linnoff88-dev.github.io/arckhe-prompts/)
 - Leituras do acervo (exemplos práticos):
-  - Introduçêo e visêo geral: [2191](../../data/2494987106/2191/content.txt)
-  - Estrutura de um bom prompt: [4807](../../data/2494987106/4807/content.txt)
-  - Guia para iniciantes e avançado: [4819](../../data/2494987106/4819/content.txt)
+  - Introduçêo e visêo geral: [2191](https://linnoff88-dev.github.io/arckhe-prompts/)
+  - Estrutura de um bom prompt: [4807](https://linnoff88-dev.github.io/arckhe-prompts/)
+  - Guia para iniciantes e avançado: [4819](https://linnoff88-dev.github.io/arckhe-prompts/)
 
 ## Exercícios práticos
 - Reescreva 2 prompts do seu dia a dia usando a anatomia completa; compare resultados antes/depois.

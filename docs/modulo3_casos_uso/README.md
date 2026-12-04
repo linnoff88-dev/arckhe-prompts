@@ -23,7 +23,7 @@
 - Construa um mini-guia para um caso do seu trabalho.
 
 ## Leituras (acervo)
-- [Prompt Thumb YouTube — 4836](../data/2494987106/4836/content.txt)
-- [Prompt Thumb YouTube Nano Banana — 4850](../data/2494987106/4850/content.txt)
-- [LIVES e guias — 4800](../data/2494987106/4800/content.txt)
+- [Prompt Thumb YouTube — 4836](https://linnoff88-dev.github.io/arckhe-prompts/)
+- [Prompt Thumb YouTube Nano Banana — 4850](https://linnoff88-dev.github.io/arckhe-prompts/)
+- [LIVES e guias — 4800](https://linnoff88-dev.github.io/arckhe-prompts/)
 

@@ -38,8 +38,8 @@
 > Dica: use o botêo “Editar esta página” (no topo) para sugerir melhorias via PR.
 
 ## Acervo e inventário
-- Inventário de tópicos: [docs/data/inventory.json](data/inventory.json)
-- Pasta de dados: [docs/data/2494987106](data/2494987106)
+- Inventário de tópicos: [docs/https://linnoff88-dev.github.io/arckhe-prompts/](https://linnoff88-dev.github.io/arckhe-prompts/)
+- Pasta de dados: [docs/https://linnoff88-dev.github.io/arckhe-prompts/](https://linnoff88-dev.github.io/arckhe-prompts/)
 
 ## Como acessar o conteúdo
 1. Abra o repositório no GitHub e navegue pelos módulos (pastas `docs/...`).
